@@ -1,0 +1,207 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#111111",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Tiếng Việt",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "DynamicGrid",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{160,346}",
+          "screenshots": [
+            {
+              "url": "https://hieuduongt.github.io/repo/images/DG_1.png",
+              "accessibilityText": "DynamicGrid — Màn hình chính với icon đã chỉnh kích thước"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Tuỳ chỉnh kích thước icon và widget ở Home Screen, Dock, Folder, App Library, đồng thời cho phép sắp xếp vị trí icon tuỳ chỉnh trên màn hình."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Tính năng chính"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. Đổi kích thước icon trên Màn hình chính, Dock, thư mục và Thư viện ứng dụng (0.85× – 1.25×)."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "2. Đổi kích thước nội dung widget trên Màn hình chính (0.9× – 1.1×)."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "3. Ẩn tên dưới icon, thư mục và widget."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "4. Giữ icon trên Màn hình chính rồi kéo đến vị trí mong muốn."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "5. Thay đổi áp dụng ngay, không cần respring. Đã test trên iOS 17.3.1."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Ủng hộ"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Lậy ông đi qua, lậy bà đi lại, bố thí cho thằng dev nghèo hèn để nó phục vụ quý ông quý bà :("
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://hieuduongt.github.io/repo/images/BankQR.jpg",
+          "width": 260,
+          "height": 457,
+          "cornerRadius": 12,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Mở app ngân hàng của bạn, chọn quét QR rồi quét mã trên."
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Chủ tài khoản",
+          "text": "DUONG THANH HIEU"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Số tài khoản",
+          "text": "107002042176"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Ngân hàng",
+          "text": "VietinBank - CN PHUC YEN - HOI SO"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "PayPal",
+          "action": "https://paypal.me/duongthanhhieu",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Buy Me a Coffee",
+          "action": "https://buymeacoffee.com/hieuduongit",
+          "openExternal": 1
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "English",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "DynamicGrid",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{160,346}",
+          "screenshots": [
+            {
+              "url": "https://hieuduongt.github.io/repo/images/DG_1.png",
+              "accessibilityText": "DynamicGrid — Home Screen with resized icons"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Resize icons and widgets on the Home Screen, Dock, folders and App Library, and place icons wherever you want."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Main features"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. Scale icons on the Home Screen, Dock, folders and App Library (0.85× – 1.25×)."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "2. Scale widget content on the Home Screen (0.9× – 1.1×)."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "3. Hide names under icons, folders and widgets."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "4. Long-press an icon on the Home Screen and drag it to the cell you want."
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "5. Changes apply immediately, no respring. Tested on iOS 17.3.1."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Donate"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "If this tweak helps you, a small donation keeps development going."
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://hieuduongt.github.io/repo/images/BankQR.jpg",
+          "width": 260,
+          "height": 457,
+          "cornerRadius": 12,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Open your banking app, choose scan QR, then scan the code above."
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Account holder",
+          "text": "DUONG THANH HIEU"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Account number",
+          "text": "107002042176"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Bank",
+          "text": "VietinBank - CN PHUC YEN - HOI SO"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "PayPal",
+          "action": "https://paypal.me/duongthanhhieu",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Buy Me a Coffee",
+          "action": "https://buymeacoffee.com/hieuduongit",
+          "openExternal": 1
+        }
+      ]
+    }
+  ]
+}
