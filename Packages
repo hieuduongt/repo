@@ -43,44 +43,36 @@ Name: BubbleMe
 Sileodepiction: https://hieuduongt.github.io/repo/bubbleme.depiction.json
 
 Package: com.dth.dynamicgrid
-Version: 0.0.2-alpha+roothide
+Version: 0.1.0-beta+roothide
 Architecture: iphoneos-arm64e
 Maintainer: HieuDuongIT
-Installed-Size: 552
+Installed-Size: 520
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
-Filename: ./debs/com.dth.dynamicgrid_0.0.2-alpha+roothide_iphoneos-arm64e.deb
-Size: 123776
-MD5sum: 4d74f454aea5d9f8b3f8299371c99df9
-SHA1: dcef899ee404c7c223b3a682069cc2ed5e78b6ab
-SHA256: 3c07dfa2331858d9d8059a1c26efc7e66d34cbe02f31f6680d06fd3677f6e9ec
+Filename: ./debs/com.dth.dynamicgrid_0.1.0-beta+roothide_iphoneos-arm64e.deb
+Size: 114558
+MD5sum: 9176438469d7fd089068e14f787f0c0a
+SHA1: 7489211086593895db7f3f4808484616ad13491d
+SHA256: 6b07dd49edb773dc196b63283438057e077100bfd465a649c6b318331ff89366
 Section: Tweaks
-Homepage: https://hieuduongit.com
 Description: Tuỳ chỉnh kích thước icon và widget ở Home Screen, Dock, Folder, App Library, đồng thời cho phép sắp xếp vị trí icon tuỳ chỉnh trên màn hình. Đã test hoạt động tốt trên ios 17.3.1
 Author: HieuDuongIT
-Depiction: https://hieuduongt.github.io/repo/dynamicgrid.html
-Icon: file:///Library/PreferenceBundles/DynamicGridPrefs.bundle/icon@2x.png
 Name: DynamicGrid
-SileoDepiction: https://hieuduongt.github.io/repo/dynamicgrid.depiction.json
 
 Package: com.dth.dynamicgrid
-Version: 0.0.2-alpha+rootless
+Version: 0.1.0-beta+rootless
 Architecture: iphoneos-arm64
 Maintainer: HieuDuongIT
-Installed-Size: 552
+Installed-Size: 520
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
-Filename: ./debs/com.dth.dynamicgrid_0.0.2-alpha+rootless_iphoneos-arm64.deb
-Size: 123784
-MD5sum: 79356f58e02527f02599e391a696f4dd
-SHA1: fc857ff6b5ddb4713e7ebd4ffd6c926ea827a3b3
-SHA256: 5484bd6681b0e3a7820ae11514c86fa58b30e0eefc75abccd71d78a799392f2e
+Filename: ./debs/com.dth.dynamicgrid_0.1.0-beta+rootless_iphoneos-arm64.deb
+Size: 114648
+MD5sum: 04317c4cff8b6a18ebe3873c56008ef1
+SHA1: f426117605c53ccf2dc071a1fc3bed06ed128bc2
+SHA256: 3cb9b8035319f07455b227ceff85c527959387dc7c6008287f2e0dda8959a49a
 Section: Tweaks
-Homepage: https://hieuduongit.com
 Description: Tuỳ chỉnh kích thước icon và widget ở Home Screen, Dock, Folder, App Library, đồng thời cho phép sắp xếp vị trí icon tuỳ chỉnh trên màn hình. Đã test hoạt động tốt trên ios 17.3.1
 Author: HieuDuongIT
-Depiction: https://hieuduongt.github.io/repo/dynamicgrid.html
-Icon: file:///Library/PreferenceBundles/DynamicGridPrefs.bundle/icon@2x.png
 Name: DynamicGrid
-SileoDepiction: https://hieuduongt.github.io/repo/dynamicgrid.depiction.json
 
 Package: com.dth.dynamicnotch
 Version: 1.5.5+roothide
